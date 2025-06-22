@@ -15,6 +15,7 @@
 ![image](https://github.com/user-attachments/assets/22725e7b-94b0-48c3-98f0-776cff36fe6e)
 
 You will **NEED** to do this EVERY TIME you update, reinstall GAMMA. If your custom mod add `enhanced_animations.script`, MAKE SURE to HIDE IT like above.
+
 **You can enjoy the mod now.**
 
 Credits:
