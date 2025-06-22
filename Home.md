@@ -5,6 +5,9 @@ Follow the images belows:
 ![image](https://github.com/user-attachments/assets/d2ee3614-8eb5-4c90-a334-c8236f0ddc2a)
 ![image](https://github.com/user-attachments/assets/a95e3e85-4e77-4d9c-9be6-06b334c48790)
 
+THESE ARE FOR BASE GAMMA.
+
+TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
 - Download this:
 [FDDA Scripts Disabler.7z](https://cdn.discordapp.com/attachments/1341758166618345492/1386235633705554060/FDDA_Scripts_Disabler.7z?ex=6858f80a&is=6857a68a&hm=ccdef302365a528fb50f731bd84ce5f37b8e459cfeac6315fe2e9e6b510a6b97&)
