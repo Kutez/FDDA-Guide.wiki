@@ -11,7 +11,7 @@
 - Right-click the file, select `Hide`
 ![image](https://github.com/user-attachments/assets/59767763-6c68-40c6-9b7b-3394ffd2bff3)
 
-## REPEAT THIS **UNTIL** LITS COMPLETELY GONE, IT SHOULD LOOK LIKE THIS:
+## REPEAT THIS **UNTIL** ITS COMPLETELY GONE, IT SHOULD LOOK LIKE THIS:
 ![image](https://github.com/user-attachments/assets/22725e7b-94b0-48c3-98f0-776cff36fe6e)
 
 You will **NEED** to do this EVERY TIME you update, reinstall GAMMA. If your custom mod add `enhanced_animations.script`, MAKE SURE to HIDE IT like above.
