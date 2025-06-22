@@ -1,5 +1,5 @@
 # FDDA: Redone Installation Guide:
-- Install the [FDDA Redone](https://www.moddb.com/mods/stalker-anomaly/addons/fdda-redone). 
+- Install [FDDA Redone](https://www.moddb.com/mods/stalker-anomaly/addons/fdda-redone). 
 Follow the images belows:
 ![image](https://github.com/user-attachments/assets/c08521a1-9951-42b9-9297-a9651c8a8719)
 ![image](https://github.com/user-attachments/assets/d2ee3614-8eb5-4c90-a334-c8236f0ddc2a)
