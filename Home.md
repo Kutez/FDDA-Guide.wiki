@@ -14,4 +14,9 @@
 ## REPEAT THIS **UNTIL** LITS COMPLETELY GONE, IT SHOULD LOOK LIKE THIS:
 ![image](https://github.com/user-attachments/assets/22725e7b-94b0-48c3-98f0-776cff36fe6e)
 
+You can enjoy the mod now.
+
+Credits
+Original script disabler by G_Flat, edited by Kute
+
 
