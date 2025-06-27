@@ -26,9 +26,10 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
 And you're done.
 
+You MUST run this script every time you update/reinstall GAMMA, or getting an error related to `enhanced_animations.script`.
+
 Notices for custom-users: https://discord.com/channels/912320241713958912/1341758166618345492/1341758415113949365
 
-**You can enjoy the mod now.**
 
 Credits:
 Script hider by Abner
