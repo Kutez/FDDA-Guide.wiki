@@ -24,6 +24,9 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
 ![image](https://github.com/user-attachments/assets/611e7d41-580c-4a02-8209-cb25f624ac90)
 
+![image](https://github.com/user-attachments/assets/edb85935-7870-4fa1-87cf-be724d757c6e)
+
+
 And you're done.
 
 You MUST run this script every time you update/reinstall GAMMA, or getting an error related to `enhanced_animations.script`.
