@@ -16,22 +16,20 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 ![image](https://github.com/user-attachments/assets/617de167-cb5d-4334-a45e-3eb239494a08)
 
 
-- Search for `enhanced_animations.script` in MO2
-![image](https://github.com/user-attachments/assets/65b41da0-2756-4234-ba86-8784c79ae31f)
+- Right click it>Open in explorer.
+![image](https://github.com/user-attachments/assets/ddd2e510-c7f3-443f-9e90-a4eb6c6a9930)
 
-- Right-click the file, select `Hide`
-![image](https://github.com/user-attachments/assets/59767763-6c68-40c6-9b7b-3394ffd2bff3)
+- Run the `toggle_hide_script.bat` file.
+![image](https://github.com/user-attachments/assets/611e7d41-580c-4a02-8209-cb25f624ac90)
 
-## REPEAT THIS **UNTIL** ITS COMPLETELY GONE, IT SHOULD LOOK LIKE THIS:
-![image](https://github.com/user-attachments/assets/22725e7b-94b0-48c3-98f0-776cff36fe6e)
-
-You will **NEED** to do this EVERY TIME you update, reinstall GAMMA. If your custom mod add `enhanced_animations.script`, MAKE SURE to HIDE IT like above.
+And you're done.
 
 Notices for custom-users: https://discord.com/channels/912320241713958912/1341758166618345492/1341758415113949365
 
 **You can enjoy the mod now.**
 
 Credits:
+Script hider by Abner
 Original script disabler by G_Flat, edited by Kute
 
 
