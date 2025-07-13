@@ -9,6 +9,8 @@ THESE ARE FOR BASE GAMMA.
 
 TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
+- Install [FDDA:Redone - Fixes](https://www.moddb.com/mods/stalker-anomaly/addons/fdda-redone-fixes) (optional)
+
 - Download this:
 [FDDA Scripts Disabler.7z (Open in New Tab)](https://discord.com/channels/912320241713958912/1341758166618345492/1388135028206080010)
 
