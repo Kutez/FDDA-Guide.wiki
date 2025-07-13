@@ -24,7 +24,7 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
 - Run the `toggle-hide.bat` file.
 
-![image](https://github.com/user-attachments/assets/611e7d41-580c-4a02-8209-cb25f624ac90)
+<img width="157" height="71" alt="image" src="https://github.com/user-attachments/assets/13fa3d57-3990-4a85-879f-53e5331d0283" />
 
 ![image](https://github.com/user-attachments/assets/edb85935-7870-4fa1-87cf-be724d757c6e)
 
