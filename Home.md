@@ -25,7 +25,9 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 - Run the `toggle-hide.bat` file.
 
 <img width="157" height="71" alt="image" src="https://github.com/user-attachments/assets/13fa3d57-3990-4a85-879f-53e5331d0283" />
+
 - Press 1 to hide the scripts.
+
 
 <img width="281" height="89" alt="image" src="https://github.com/user-attachments/assets/b764dcc3-4aca-4d19-acef-66ff24f4e57a" />
 
