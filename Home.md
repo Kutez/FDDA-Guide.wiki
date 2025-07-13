@@ -22,7 +22,7 @@ TICK THE PATCHES FOR THE MODS THAT YOU'VE ALSO INSTALLED.
 
 ![image](https://github.com/user-attachments/assets/ddd2e510-c7f3-443f-9e90-a4eb6c6a9930)
 
-- Run the `toggle_hide_script.bat` file.
+- Run the `toggle-hide.bat` file.
 
 ![image](https://github.com/user-attachments/assets/611e7d41-580c-4a02-8209-cb25f624ac90)
 
